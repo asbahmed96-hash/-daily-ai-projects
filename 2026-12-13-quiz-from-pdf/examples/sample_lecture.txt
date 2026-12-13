@@ -1,0 +1,23 @@
+Introduction to Computers
+
+A computer is an electronic device that accepts data, processes it
+according to a set of instructions called a program, produces output,
+and stores the results for future use. The two main components of a
+computer system are hardware and software. Hardware is the physical
+parts you can touch, such as the keyboard, mouse, monitor, and the
+system unit. Software is the programs and instructions that tell the
+hardware what to do, such as the operating system and applications.
+
+Hardware is divided into external devices, which sit outside the system
+unit, and internal components, which are inside it. Input devices, such
+as the keyboard and mouse, send data into the computer. Output devices,
+such as the monitor and printer, present the processed information to
+the user. Secondary storage devices, such as hard disks and USB flash
+drives, keep data permanently even when the power is off.
+
+The operating system is the most important software on a computer. It
+manages the hardware, runs applications, provides a user interface, and
+controls files and security. Operating systems can be proprietary, like
+Microsoft Windows and macOS, where the source code is closed, or
+open-source, like Linux, where the source code is freely available for
+anyone to study and modify.
