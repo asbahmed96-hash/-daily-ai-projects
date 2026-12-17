@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مؤقّت التركيز — Pomodoro Focus Timer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="focus">
+<main class="card">
+  <h1>⏱️ مؤقّت التركيز</h1>
+  <p class="sub">Pomodoro Focus Timer — ركّز ٢٥ دقيقة، وخد استراحة ٥ دقايق</p>
+
+  <nav class="modes">
+    <button type="button" data-mode-btn="focus">تركيز</button>
+    <button type="button" data-mode-btn="short">استراحة قصيرة</button>
+    <button type="button" data-mode-btn="long">استراحة طويلة</button>
+  </nav>
+
+  <div id="modeLabel" class="mode-label">تركيز · Focus</div>
+  <div id="time" class="time">25:00</div>
+  <div class="progress"><div id="bar"></div></div>
+  <p id="status" class="status" role="status"></p>
+
+  <div class="controls">
+    <button type="button" id="startBtn" class="primary">ابدأ</button>
+    <button type="button" id="resetBtn">من الأول</button>
+    <button type="button" id="skipBtn">تخطّي ⏭️</button>
+  </div>
+
+  <label class="task-label" for="task">هتركز على إيه دلوقتي؟</label>
+  <input id="task" type="text" placeholder="مثال: مذاكرة محاضرة البايثون" maxlength="120">
+
+  <p class="sessions">جلسات تركيز النهاردة: <strong id="sessions">0</strong> 🍅</p>
+
+  <fieldset class="settings">
+    <legend>المدد بالدقايق</legend>
+    <label>تركيز <input id="focusMin" type="number" min="1" max="180" value="25"></label>
+    <label>قصيرة <input id="shortMin" type="number" min="1" max="180" value="5"></label>
+    <label>طويلة <input id="longMin" type="number" min="1" max="180" value="15"></label>
+  </fieldset>
+
+  <p class="hint">مسافة (Space) = ابدأ / إيقاف مؤقت · بعد كل ٤ جلسات تركيز استراحة طويلة</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
