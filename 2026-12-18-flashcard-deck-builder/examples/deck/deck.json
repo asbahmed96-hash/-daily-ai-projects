@@ -1,0 +1,53 @@
+{
+  "title": "بايثون وإنجليزي",
+  "cards": [
+    {
+      "front": "variable",
+      "back": "متغير — اسم بيخزن قيمة وتقدر تغيّرها",
+      "tags": [
+        "python",
+        "basics"
+      ]
+    },
+    {
+      "front": "loop",
+      "back": "تكرار تنفيذ نفس الكود أكتر من مرة",
+      "tags": [
+        "python",
+        "basics"
+      ]
+    },
+    {
+      "front": "function",
+      "back": "دالة — كود جاهز بتناديه باسمه",
+      "tags": [
+        "python",
+        "basics"
+      ]
+    },
+    {
+      "front": "deadline",
+      "back": "الموعد النهائي لتسليم الشغل",
+      "tags": [
+        "english",
+        "freelance"
+      ]
+    },
+    {
+      "front": "invoice",
+      "back": "فاتورة — ورقة فيها تمن الشغل",
+      "tags": [
+        "english",
+        "freelance"
+      ]
+    },
+    {
+      "front": "client",
+      "back": "عميل — الشخص اللي طالب الشغل",
+      "tags": [
+        "english",
+        "freelance"
+      ]
+    }
+  ]
+}

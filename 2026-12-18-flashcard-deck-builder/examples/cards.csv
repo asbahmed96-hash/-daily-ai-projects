@@ -1,0 +1,7 @@
+front,back,tags
+variable,متغير — اسم بيخزن قيمة وتقدر تغيّرها,python;basics
+loop,تكرار تنفيذ نفس الكود أكتر من مرة,python;basics
+function,دالة — كود جاهز بتناديه باسمه,python;basics
+deadline,الموعد النهائي لتسليم الشغل,english;freelance
+invoice,فاتورة — ورقة فيها تمن الشغل,english;freelance
+client,عميل — الشخص اللي طالب الشغل,english;freelance

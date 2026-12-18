@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>بايثون وإنجليزي</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 24px; color: #1a1a1a; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+  .card { border: 1.5px dashed #999; border-radius: 10px; padding: 18px 14px; min-height: 110px;
+           display: flex; flex-direction: column; justify-content: center; text-align: center;
+           break-inside: avoid; position: relative; }
+  .card p { font-size: 1.15rem; margin: 0; overflow-wrap: anywhere; }
+  .card small { color: #666; margin-top: 8px; }
+  .num { position: absolute; top: 6px; inset-inline-start: 10px; color: #999; font-size: .8rem; }
+  .back { background: #f6f8ff; }
+  @media print { h2 { break-before: page; } h2:first-of-type { break-before: auto; } }
+</style>
+</head>
+<body>
+  <h1 dir="auto">بايثون وإنجليزي</h1>
+  <p>6 بطاقة / cards — اطبع الصفحة وقصّ على الخطوط المتقطعة، أو استورد anki.tsv في Anki.</p>
+    <h2>الوش — الأسئلة / Fronts</h2>
+    <div class="grid">
+      <section class="card front" dir="auto"><span class="num">1</span><p>variable</p><small>python · basics</small></section>
+      <section class="card front" dir="auto"><span class="num">2</span><p>loop</p><small>python · basics</small></section>
+      <section class="card front" dir="auto"><span class="num">3</span><p>function</p><small>python · basics</small></section>
+      <section class="card front" dir="auto"><span class="num">4</span><p>deadline</p><small>english · freelance</small></section>
+      <section class="card front" dir="auto"><span class="num">5</span><p>invoice</p><small>english · freelance</small></section>
+      <section class="card front" dir="auto"><span class="num">6</span><p>client</p><small>english · freelance</small></section>
+    </div>
+    <h2>الضهر — الإجابات / Backs</h2>
+    <div class="grid">
+      <section class="card back" dir="auto"><span class="num">1</span><p>متغير — اسم بيخزن قيمة وتقدر تغيّرها</p><small>python · basics</small></section>
+      <section class="card back" dir="auto"><span class="num">2</span><p>تكرار تنفيذ نفس الكود أكتر من مرة</p><small>python · basics</small></section>
+      <section class="card back" dir="auto"><span class="num">3</span><p>دالة — كود جاهز بتناديه باسمه</p><small>python · basics</small></section>
+      <section class="card back" dir="auto"><span class="num">4</span><p>الموعد النهائي لتسليم الشغل</p><small>english · freelance</small></section>
+      <section class="card back" dir="auto"><span class="num">5</span><p>فاتورة — ورقة فيها تمن الشغل</p><small>english · freelance</small></section>
+      <section class="card back" dir="auto"><span class="num">6</span><p>عميل — الشخص اللي طالب الشغل</p><small>english · freelance</small></section>
+    </div>
+</body>
+</html>
