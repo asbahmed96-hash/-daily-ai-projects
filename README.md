@@ -7,6 +7,7 @@ A new small, working project every day — free-AI tools for students and beginn
 
 | التاريخ | المشروع | بيعمل إيه |
 |---|---|---|
+| 2026-12-19 | [whatsapp-shop-order-page](2026-12-19-whatsapp-shop-order-page/) | صفحة طلبات بالعربي للمحلات الصغيرة: سلة وحساب توصيل، والطلب يوصل رسالة واتساب جاهزة — من غير سيرفر ولا مكتبات |
 | 2026-12-18 | [flashcard-deck-builder](2026-12-18-flashcard-deck-builder/) | بيحوّل ملف CSV لبطاقات مذاكرة جاهزة للطباعة وملف استيراد Anki، مع كشف البطاقات الناقصة والمكررة |
 | 2026-12-17 | [pomodoro-focus-timer](2026-12-17-pomodoro-focus-timer/) | مؤقّت تركيز بومودورو بالعربي في المتصفح: جلسات تركيز واستراحة، عدّاد جلسات اليوم، وتنبيه صوتي — من غير أي مكتبات |
 | 2026-12-16 | [freelance-invoice-generator](2026-12-16-freelance-invoice-generator/) | بيحوّل ملف JSON لفاتورة HTML جاهزة للطباعة بالعربي أو الإنجليزي، مع حساب الخصم والضريبة بدقة |

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اطلب على واتساب</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="shop-name">المحل</h1>
+    <p id="tagline"></p>
+    <a class="cart-link" href="#cart">🛒 السلة (<span id="cart-count">0</span>)</a>
+  </header>
+
+  <main>
+    <section aria-label="المنتجات">
+      <input id="search" type="search" placeholder="دوّر على منتج…" aria-label="بحث عن منتج">
+      <div id="categories" class="chips"></div>
+      <div id="products" class="grid"></div>
+    </section>
+
+    <section id="cart" aria-label="سلة الطلب">
+      <h2>طلبك</h2>
+      <div id="cart-lines"></div>
+      <div class="totals">
+        <div><span>الإجمالي الفرعي</span><span id="subtotal">0</span></div>
+        <div><span>التوصيل</span><span id="delivery">—</span></div>
+        <div class="grand"><span>الإجمالي</span><span id="total">0</span></div>
+      </div>
+
+      <label>الاسم *
+        <input id="name" type="text" autocomplete="name" placeholder="اسمك بالكامل">
+      </label>
+      <label>رقم الموبايل
+        <input id="phone" type="tel" autocomplete="tel" placeholder="01xxxxxxxxx">
+      </label>
+      <label>العنوان *
+        <textarea id="address" rows="2" placeholder="المحافظة، المنطقة، الشارع، علامة مميزة"></textarea>
+      </label>
+      <label>ملاحظات
+        <input id="notes" type="text" placeholder="أي حاجة عايز تقولها لنا؟ (اختياري)">
+      </label>
+      <p id="error" class="error" hidden></p>
+      <button id="checkout" class="checkout" disabled>ابعت الطلب على واتساب 💬</button>
+      <p class="hint">هيفتح واتساب برسالة جاهزة فيها طلبك، دوس إرسال بس.</p>
+    </section>
+  </main>
+
+  <footer>صفحة طلبات بسيطة — من غير تسجيل ومن غير دفع أونلاين، الدفع عند الاستلام.</footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
