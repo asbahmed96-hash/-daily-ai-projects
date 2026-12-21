@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منشئ السيرة الذاتية بالعربي</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="layout">
+  <section class="editor no-print">
+    <h1>منشئ السيرة الذاتية 📄</h1>
+    <p class="hint">املى بياناتك وهتشوف المعاينة على طول، وبعدين اطبعها PDF من زرار الطباعة.</p>
+
+    <label>الاسم الكامل *<input id="name" type="text" placeholder="مثال: سارة محمد"></label>
+    <label>المسمى الوظيفي<input id="title" type="text" placeholder="مثال: مطوّرة واجهات ويب"></label>
+    <div class="row">
+      <label>البريد الإلكتروني<input id="email" type="email" dir="ltr" placeholder="name@example.com"></label>
+      <label>رقم الهاتف<input id="phone" type="tel" dir="ltr" placeholder="01xxxxxxxxx"></label>
+    </div>
+    <label>المدينة<input id="city" type="text" placeholder="مثال: القاهرة"></label>
+    <label>نبذة عنك<textarea id="summary" rows="3" placeholder="سطرين تلاتة عنك وعن اللي بتدوّر عليه"></textarea></label>
+    <label>الخبرات — كل خبرة في سطر: المسمى | الشركة | الفترة | وصف
+      <textarea id="experience" rows="4" placeholder="متدرب تطوير ويب | شركة مثال | صيف 2026 | بنيت صفحات بـ HTML وCSS"></textarea></label>
+    <label>التعليم — كل مرحلة في سطر: الشهادة | الجامعة | الفترة | ملاحظة
+      <textarea id="education" rows="3" placeholder="بكالوريوس تكنولوجيا المعلومات | جامعة مثال | 2026 - 2030 |"></textarea></label>
+    <label>المهارات — افصل بينها بفاصلة<input id="skills" type="text" placeholder="HTML, CSS, JavaScript"></label>
+    <label>اللغات — افصل بينها بفاصلة<input id="languages" type="text" placeholder="العربية (لغة أم)، الإنجليزية (جيد)"></label>
+
+    <p id="errors" class="errors" role="alert"></p>
+    <div class="buttons">
+      <button id="printBtn" type="button">🖨️ طباعة / حفظ PDF</button>
+      <button id="saveBtn" type="button">حفظ البيانات JSON</button>
+      <label class="file-btn">فتح ملف JSON<input id="loadInput" type="file" accept=".json,application/json" hidden></label>
+      <button id="exampleBtn" type="button">مثال جاهز</button>
+      <button id="clearBtn" type="button">مسح الكل</button>
+    </div>
+    <p class="hint">بياناتك بتفضل على جهازك — الصفحة مش بتبعت أي حاجة لأي سيرفر.</p>
+  </section>
+
+  <section class="sheet">
+    <div id="preview" class="cv"></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

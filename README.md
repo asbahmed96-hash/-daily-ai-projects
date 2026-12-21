@@ -7,6 +7,7 @@ A new small, working project every day — free-AI tools for students and beginn
 
 | التاريخ | المشروع | بيعمل إيه |
 |---|---|---|
+| 2026-12-21 | [arabic-cv-builder](2026-12-21-arabic-cv-builder/) | منشئ سيرة ذاتية بالعربي في المتصفح: معاينة مباشرة، طباعة PDF، وحفظ البيانات JSON — من غير سيرفر ولا مكتبات |
 | 2026-12-20 | [smart-file-organizer](2026-12-20-smart-file-organizer/) | بيرتب أي فولدر ملخبط حسب نوع الملف، بمعاينة قبل التنفيذ وتراجع كامل — بايثون من غير مكتبات |
 | 2026-12-19 | [whatsapp-shop-order-page](2026-12-19-whatsapp-shop-order-page/) | صفحة طلبات بالعربي للمحلات الصغيرة: سلة وحساب توصيل، والطلب يوصل رسالة واتساب جاهزة — من غير سيرفر ولا مكتبات |
 | 2026-12-18 | [flashcard-deck-builder](2026-12-18-flashcard-deck-builder/) | بيحوّل ملف CSV لبطاقات مذاكرة جاهزة للطباعة وملف استيراد Anki، مع كشف البطاقات الناقصة والمكررة |
