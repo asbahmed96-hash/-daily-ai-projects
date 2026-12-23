@@ -1,0 +1,16 @@
+{
+  "rows_in": 6,
+  "empty_rows_removed": 1,
+  "duplicate_rows_removed": 2,
+  "cells_trimmed": 16,
+  "cells_digits_normalized": 11,
+  "columns_dropped": [],
+  "rows_out": 3,
+  "missing_per_column": {
+    "المنتج": 0,
+    "السعر": 0,
+    "الكمية": 1,
+    "ملاحظات": 2
+  },
+  "delimiter_detected": ","
+}

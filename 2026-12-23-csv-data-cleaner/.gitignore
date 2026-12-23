@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+*_clean.csv
+!examples/messy_clean.csv
