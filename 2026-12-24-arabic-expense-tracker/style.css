@@ -1,0 +1,33 @@
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, "Segoe UI", Tahoma, sans-serif; background: #f4f6f8; color: #17202a; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { margin: 0 0 4px; }
+h2 { margin: 0 0 12px; font-size: 1.1rem; }
+.muted { color: #5d6d7e; }
+.pos { color: #1e8449; } .neg { color: #c0392b; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 20px 0; }
+.card, .panel { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 16px; }
+.card small { display: block; color: #5d6d7e; margin-bottom: 6px; }
+.card b { font-size: 1.25rem; }
+.panel { margin-bottom: 16px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+label { display: grid; gap: 6px; font-size: .9rem; color: #34495e; }
+input, select { padding: 10px; border: 1px solid #ccd6e0; border-radius: 10px; font: inherit; background: #fff; }
+button { margin-top: 14px; padding: 11px 20px; border: 0; border-radius: 10px; background: #1e8449; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+button.ghost { background: #eef2f6; color: #17202a; margin-top: 0; }
+.error { color: #c0392b; min-height: 1.2em; margin: 8px 0 0; }
+.row { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; }
+.row h2 { flex: 1; margin: 0; }
+.cat { display: grid; grid-template-columns: 130px 1fr auto; align-items: center; gap: 10px; margin: 8px 0; }
+.bar { height: 12px; background: #eef2f6; border-radius: 99px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: #f39c12; border-radius: 99px; }
+ul { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; }
+li { display: flex; align-items: center; gap: 10px; border: 1px solid #eef2f6; border-radius: 12px; padding: 10px 12px; }
+li .grow { flex: 1; display: grid; }
+li small { color: #5d6d7e; }
+.badge { padding: 3px 10px; border-radius: 99px; font-size: .8rem; font-weight: 700; }
+.badge.expense { background: #fdecea; color: #c0392b; }
+.badge.income { background: #e8f6ee; color: #1e8449; }
+li button { margin: 0; padding: 4px 10px; background: transparent; color: #98a4b3; }
+@media (max-width: 560px) { .cards { grid-template-columns: 1fr; } .cat { grid-template-columns: 1fr; } }

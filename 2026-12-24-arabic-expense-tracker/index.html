@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>متتبّع المصروفات — Arabic Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>💰 متتبّع المصروفات</h1>
+  <p class="muted">سجّل دخلك ومصروفاتك وشوف فلوسك رايحة فين. بياناتك بتتخزن في متصفحك بس — مفيش سيرفر ومفيش حساب.</p>
+
+  <section class="cards">
+    <div class="card"><small>الدخل</small><b id="income" class="pos">٠</b></div>
+    <div class="card"><small>المصروفات</small><b id="expense" class="neg">٠</b></div>
+    <div class="card"><small>الرصيد</small><b id="balance">٠</b></div>
+  </section>
+
+  <section class="panel">
+    <h2>عملية جديدة</h2>
+    <div class="grid">
+      <label>الوصف<input id="title" placeholder="مثال: مواصلات الجامعة"></label>
+      <label>المبلغ (ج.م)<input id="amount" type="number" min="0" step="0.01" placeholder="50"></label>
+      <label>النوع
+        <select id="type"><option value="expense">مصروف</option><option value="income">دخل</option></select>
+      </label>
+      <label>التصنيف<select id="category"></select></label>
+      <label>التاريخ<input id="date" type="date"></label>
+    </div>
+    <p id="error" class="error" role="alert"></p>
+    <button id="add" type="button">➕ ضيف العملية</button>
+  </section>
+
+  <section class="panel">
+    <h2>المصروفات حسب التصنيف</h2>
+    <div id="categories"></div>
+  </section>
+
+  <section class="panel">
+    <div class="row">
+      <h2>العمليات</h2>
+      <label>الشهر<input id="month" type="month"></label>
+      <button id="all" type="button" class="ghost">كل الشهور</button>
+      <button id="export" type="button" class="ghost">⬇️ تصدير CSV</button>
+    </div>
+    <ul id="list"></ul>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
