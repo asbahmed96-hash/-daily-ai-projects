@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, "Segoe UI", Tahoma, sans-serif; margin: 0; background: #f4f6fb; color: #1c2333; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { margin: 8px 0; }
+.sub { color: #4a5468; line-height: 1.7; }
+.controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 18px 0; }
+.controls label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: .95rem; }
+.controls input, .controls select { padding: 9px; border: 1px solid #c6cede; border-radius: 8px; font: inherit; background: #fff; }
+#dropZone { border: 2px dashed #7d8db0; border-radius: 14px; padding: 38px 16px; text-align: center; cursor: pointer; background: #fff; }
+#dropZone.over { border-color: #2456c8; background: #e8efff; }
+#dropZone .hint { color: #77809a; font-size: .9rem; }
+#summary { font-weight: 700; min-height: 1.4em; }
+#results { list-style: none; padding: 0; display: grid; gap: 12px; }
+.card { display: flex; gap: 14px; align-items: center; background: #fff; border-radius: 12px; padding: 12px; box-shadow: 0 1px 4px rgba(20,30,60,.08); }
+.card img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; background: #eef1f7; }
+.card p { margin: 4px 0 8px; color: #4a5468; }
+.card a { color: #2456c8; font-weight: 700; text-decoration: none; }
+.msg { background: #fff7e0; border-radius: 10px; padding: 10px 14px; }
+@media (prefers-color-scheme: dark) {
+  body { background: #12151d; color: #e8ecf5; }
+  .sub, .card p { color: #aab3c7; }
+  #dropZone, .card, .controls input, .controls select { background: #1c212e; color: inherit; }
+  #dropZone.over { background: #22304f; }
+  .msg { background: #3a3216; }
+}

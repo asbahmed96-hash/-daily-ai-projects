@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ضاغط الصور — Browser Image Compressor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>🗜️ ضاغط الصور</h1>
+  <p class="sub">صغّر حجم صورك قبل ما تبعتها أو ترفعها — كل حاجة بتحصل في متصفحك،
+  الصور ما بتطلعش من جهازك أبدًا. <span lang="en" dir="ltr">Images never leave your device.</span></p>
+
+  <section class="controls" aria-label="إعدادات الضغط">
+    <label>الجودة <output id="qualityValue">80%</output>
+      <input type="range" id="quality" min="10" max="100" value="80">
+    </label>
+    <label>أقصى عرض (بكسل، 0 = بدون تغيير)
+      <input type="number" id="maxWidth" min="0" step="10" value="1600">
+    </label>
+    <label>الصيغة
+      <select id="format">
+        <option value="image/jpeg" selected>JPEG — الأصغر للصور</option>
+        <option value="image/webp">WebP — أصغر لمواقع الويب</option>
+        <option value="image/png">PNG — بدون فقد (أكبر)</option>
+      </select>
+    </label>
+  </section>
+
+  <div id="dropZone" role="button" tabindex="0" aria-label="اختيار الصور">
+    <p>📷 اسحب الصور هنا أو دوس للاختيار</p>
+    <p class="hint">تقدر تختار أكتر من صورة مرة واحدة</p>
+  </div>
+  <input type="file" id="fileInput" accept="image/*" multiple hidden>
+
+  <p id="summary" aria-live="polite"></p>
+  <ul id="results"></ul>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
