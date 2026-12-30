@@ -1,0 +1,4 @@
+# حط مواقعك هنا — رابط في كل سطر، أو: الاسم | الرابط
+# Put your sites here — one URL per line, or: Name | URL
+موقعي | https://example.com
+https://example.org
