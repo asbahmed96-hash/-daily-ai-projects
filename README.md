@@ -7,6 +7,7 @@ A new small, working project every day — free-AI tools for students and beginn
 
 | التاريخ | المشروع | بيعمل إيه |
 |---|---|---|
+| 2026-12-31 | [attendance-tracker](2026-12-31-attendance-tracker/) | متتبّع حضور وغياب للمدرّسين والسناتر: بيحوّل سجل CSV (بالعربي أو الإنجليزي) لتقرير نسبة حضور كل طالب ومين تحت حد التحذير وأيام غيابه، وتقارير Markdown/CSV/JSON — بايثون من غير مكتبات |
 | 2026-12-30 | [website-health-checker](2026-12-30-website-health-checker/) | بيفحص مواقعك: شغالة ولا واقعة، سرعة الرد، وأيام شهادة SSL المتبقية مع تحذير قبل ما تخلص، وتقارير Markdown/JSON — بايثون من غير مكتبات |
 | 2026-12-29 | [browser-image-compressor](2026-12-29-browser-image-compressor/) | ضاغط صور بالعربي في المتصفح: جودة وأقصى عرض وتحويل JPEG/WebP/PNG ومعاينة قبل/بعد — الصور ما بتطلعش من جهازك، من غير سيرفر ولا مكتبات |
 | 2026-12-28 | [timetable-conflict-checker](2026-12-28-timetable-conflict-checker/) | بيقرأ جدولك الدراسي من CSV ويكشف المحاضرات المتعارضة والأوقات الفاضية وساعات كل مادة أسبوعيًا، ويصدّر تقويم ICS أسبوعي — بايثون من غير مكتبات |
