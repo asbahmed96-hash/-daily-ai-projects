@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مدرب سرعة الكتابة بالعربي | Arabic Typing Trainer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+  <h1>⌨️ مدرب سرعة الكتابة</h1>
+  <p class="sub">اكتب النص اللي تحت زي ما هو بالظبط، والعداد بيبدأ مع أول حرف. النتيجة: سرعة (كلمة/دقيقة) + دقة %.</p>
+
+  <div class="controls">
+    <label>اللغة
+      <select id="lang">
+        <option value="ar" selected>العربية</option>
+        <option value="en">English</option>
+      </select>
+    </label>
+    <button id="newText" type="button">🔄 نص جديد</button>
+    <button id="restart" type="button">↺ من الأول</button>
+  </div>
+
+  <p id="target" class="target" dir="rtl"></p>
+  <textarea id="input" rows="3" placeholder="ابدأ الكتابة هنا…" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+
+  <div class="bar"><div id="progressFill"></div></div>
+
+  <section class="stats">
+    <div><span id="wpm">0</span><small>كلمة / دقيقة</small></div>
+    <div><span id="accuracy">100%</span><small>الدقة</small></div>
+    <div><span id="errors">0</span><small>أخطاء</small></div>
+    <div><span id="time">0.0</span><small>ثانية</small></div>
+  </section>
+
+  <p id="result" class="result" hidden></p>
+  <p id="best" class="best"></p>
+</main>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
