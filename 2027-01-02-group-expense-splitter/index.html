@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مقسّم المصروفات الجماعية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>🧾 مقسّم المصروفات الجماعية</h1>
+  <p class="muted">رحلة، سكن مشترك، أو أكل مع الصحاب: سجّل مين دفع إيه، وهنقولك مين يدفع لمين بأقل عدد تحويلات. البيانات في متصفحك بس.</p>
+
+  <section>
+    <h2>١) الأسماء</h2>
+    <div class="row">
+      <input id="person-name" placeholder="اسم الشخص" autocomplete="off">
+      <button id="add-person">ضيف</button>
+      <label>العملة <input id="currency" size="6"></label>
+    </div>
+    <div id="people"></div>
+  </section>
+
+  <section>
+    <h2>٢) مصروف جديد</h2>
+    <div class="row">
+      <input id="title" placeholder="إيه المصروف؟ (أكل، مواصلات…)">
+      <input id="amount" inputmode="decimal" placeholder="المبلغ">
+    </div>
+    <div class="row">
+      <label>مين دفع؟ <select id="payer"></select></label>
+    </div>
+    <p class="muted">المصروف ده على مين؟</p>
+    <div id="participants" class="row"></div>
+    <button id="add-expense" class="primary">ضيف المصروف</button>
+  </section>
+
+  <section>
+    <h2>٣) المصروفات</h2>
+    <ul id="expenses"></ul>
+    <div id="result"></div>
+    <div class="row">
+      <button id="copy" class="primary">نسخ ملخص للواتساب</button>
+      <button id="demo">مثال جاهز</button>
+      <button id="clear">مسح الكل</button>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

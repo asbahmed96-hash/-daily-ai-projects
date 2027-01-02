@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, "Segoe UI", Tahoma, sans-serif; margin: 0; background: #f6f7f9; color: #1c2333; }
+main { max-width: 680px; margin: 0 auto; padding: 20px 16px 48px; }
+section { background: #fff; border: 1px solid #e3e6ee; border-radius: 14px; padding: 16px; margin: 14px 0; }
+h1 { font-size: 1.5rem; } h2 { font-size: 1.05rem; margin-top: 0; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0; }
+input, select, button { font: inherit; padding: 9px 12px; border: 1px solid #c9cfdd; border-radius: 10px; background: #fff; }
+button { cursor: pointer; } button:hover { background: #eef1f8; }
+button.primary { background: #2563eb; color: #fff; border-color: #2563eb; }
+.muted { color: #68738c; }
+.chip { display: inline-block; background: #eef1f8; border-radius: 999px; padding: 4px 10px; margin: 3px; }
+.chip button { border: 0; padding: 0 2px; background: transparent; }
+.check { background: #f6f7f9; border: 1px solid #e3e6ee; border-radius: 10px; padding: 7px 10px; }
+li { margin: 6px 0; }
+@media (prefers-color-scheme: dark) {
+  body { background: #12151d; color: #e8ebf4; }
+  section, input, select, button { background: #1b1f2b; border-color: #333a4f; color: inherit; }
+  .chip, .check { background: #232839; border-color: #333a4f; }
+}
